@@ -17,18 +17,18 @@ title = "Research"
 * SOSP '26, Artifact Evaluator, *Distinguished Artifact Evaluator Award* ([link](https://sigops.org/s/conferences/sosp/2026/index.html), [link](/sosp_26_daea.pdf))
 -->
 
-* IEEE Transactions on Software Engineering '26, Reviewer
-* PETS '26, Artifact Evaluator
-* IEEE BigData '26, External Reviewer
-* ESORICS '25, Subreviewer
-* VLDB '24, Artifact Reproducibility Reviewer
-* DBSec '24, Subreviewer
-* WebConf '23, Artifact Reviewer
-* IEEE ICC '23, Subreviewer
-* ESORICS '23, Subreviewer
-* IEEE BigData '23, Subreviewer
-* IEEE ICC '22, Subreviewer
-* IEEE BigData '22, Subreviewer
+* **IEEE Transactions on Software Engineering '26**, Reviewer
+* **PETS '26**, Artifact Evaluator
+* **IEEE BigData '26**, External Reviewer
+* **ESORICS '25**, Subreviewer
+* **VLDB '24**, Artifact Reproducibility Reviewer
+* **DBSec '24**, Subreviewer
+* **WebConf '23**, Artifact Reviewer
+* **IEEE ICC '23**, Subreviewer
+* **ESORICS '23**, Subreviewer
+* **IEEE BigData '23**, Subreviewer
+* **IEEE ICC '22**, Subreviewer
+* **IEEE BigData '22**, Subreviewer
 
 
 ---
