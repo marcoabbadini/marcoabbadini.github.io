@@ -17,6 +17,7 @@ title = "Research"
 * SOSP '26, Artifact Evaluator, *Distinguished Artifact Evaluator Award* ([link](https://sigops.org/s/conferences/sosp/2026/index.html), [link](/sosp_26_daea.pdf))
 -->
 
+* IEEE Transactions on Software Engineering '26, Reviewer
 * PETS '26, Artifact Evaluator
 * IEEE BigData '26, External Reviewer
 * ESORICS '25, Subreviewer
