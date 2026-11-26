@@ -7,35 +7,45 @@ title = "Research"
 
 ---
 
-# Service
+## Academic Service
+
+### Journal Reviewing
+
+- **IEEE Transactions on Software Engineering**, Reviewer, 2026
+
+### Conference Reviewing
+
+- **IEEE BigData**, External Reviewer, 2026
+- **ESORICS**, Subreviewer, 2025
+- **DBSec**, Subreviewer, 2024
+- **IEEE ICC**, Subreviewer, 2023
+- **ESORICS**, Subreviewer, 2023
+- **IEEE BigData**, Subreviewer, 2023
+- **IEEE ICC**, Subreviewer, 2022
+- **IEEE BigData**, Subreviewer, 2022
+
+### Artifact Evaluation
 
 <!--
-* IEEE S&P '27, Artifact Evaluator
-* PETS '27, Artifact Evaluator
-* NDSS '27, Artifact Evaluator
-* EuroSys '27, Artifact Evaluator
-* SOSP '26, Artifact Evaluator, *Distinguished Artifact Evaluator Award* ([link](https://sigops.org/s/conferences/sosp/2026/index.html), [link](/sosp_26_daea.pdf))
+- **IEEE S&P**, Artifact Evaluator, 2027
+- **PETS**, Artifact Evaluator, 2027
+- **NDSS**, Artifact Evaluator, 2027
+- **EuroSys**, Artifact Evaluator, 2027
+- **SOSP**, Artifact Evaluator, 2026.
+  *Distinguished Artifact Evaluator Award*
+  ([conference website](https://sigops.org/s/conferences/sosp/2026/index.html),
+  [award certificate](/sosp_26_daea.pdf))
 -->
 
-* **IEEE Transactions on Software Engineering '26**, Reviewer
-* **PETS '26**, Artifact Evaluator
-* **IEEE BigData '26**, External Reviewer
-* **ESORICS '25**, Subreviewer
-* **VLDB '24**, Artifact Reproducibility Reviewer
-* **DBSec '24**, Subreviewer
-* **WebConf '23**, Artifact Reviewer
-* **IEEE ICC '23**, Subreviewer
-* **ESORICS '23**, Subreviewer
-* **IEEE BigData '23**, Subreviewer
-* **IEEE ICC '22**, Subreviewer
-* **IEEE BigData '22**, Subreviewer
-
+- **PETS**, Artifact Evaluator, 2026
+- **VLDB**, Artifact Reproducibility Reviewer, 2024
+- **WebConf**, Artifact Reviewer, 2023
 
 ---
 
 * [ICC 2024](https://l.feathr.co/ICC-2024/Marco-Abbadini)
 
-# List of publications 
+## List of publications 
 
 * [ Keymix: Protecting Large Resources From Key Exfiltration](https://cs.unibg.it/seclab-papers/2026/NSS/keymix.pdf), In Proc. of the International Conference on Network and System Security (NSS), Hangzhou, China, October 2026, [[BibTex]](https://seclab.unibg.it/publications/keymix/citation.bib)
 * [SysComb: Fine-Grained Transparent System Call Filtering for Attack Surface Reduction](https://arxiv.org/pdf/2608.26871), In arXiv:2608.26871 [cs.CR]
