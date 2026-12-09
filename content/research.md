@@ -15,6 +15,7 @@ title = "Research"
 
 ### Conference Reviewing
 
+- **ITASEC**, External Reviewer, 2027
 - **IEEE BigData**, External Reviewer, 2026
 - **ESORICS**, Subreviewer, 2025
 - **DBSec**, Subreviewer, 2024
